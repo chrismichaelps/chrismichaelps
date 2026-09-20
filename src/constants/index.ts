@@ -15,6 +15,7 @@ export const PROJECT_LINKS = {
   TAGIX: "https://github.com/chrismichaelps/tagix",
   TAGIX_DOCS: "https://tagix-docs.vercel.app",
   ACP: "https://github.com/chrismichaelps/acp",
+  PUDU: "https://github.com/chrismichaelps/pudu-lang"
 } as const;
 
 export const ICON_SIZES = {

@@ -6,6 +6,13 @@ import { PROJECT_LINKS } from "../../constants";
 
 const projects: Project[] = [
   {
+    key: "pudu-programming-language",
+    title: "Pudu Programming Language",
+    description: "Pudu is a statically typed, expression-oriented language.",
+    link: PROJECT_LINKS.PUDU,
+    logo: "/icons/pudu-file@2x.png",
+  },
+  {
     key: "acp",
     title: "Agent Coordination Protocol (ACP)",
     description: "Coordination layer for autonomous coding agents sharing a repo — durable workspace state, leases, checkpoints, and review gates. TypeScript reference implementation, Docker-ready.",
